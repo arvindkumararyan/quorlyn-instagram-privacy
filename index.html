@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quorlyn Social Manager — Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1a1a1a; }
+  h1 { font-size: 1.8em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.3em; margin-top: 2em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+  .effective-date { color: #666; font-size: 0.9em; margin-bottom: 2em; }
+  ul { padding-left: 1.3em; }
+  footer { margin-top: 3em; padding-top: 1em; border-top: 1px solid #ddd; color: #666; font-size: 0.85em; }
+</style>
+</head>
+<body>
+<h1>Quorlyn Social Manager — Privacy Policy</h1>
+<p class="effective-date">Effective date: December 20, 2026</p>
+
+<p>Quorlyn ("we", "us") manages Instagram accounts for business clients ("Clients"). Quorlyn Social Manager is
+our internal tool: with a Client's written consent, it connects to the Client's Instagram Business or Creator
+account through Meta's official Instagram API so our team can read the account's posts, comments and insights,
+reply to comments and publish content on the Client's behalf.</p>
+<p>This policy explains what data the tool handles, why, how long we keep it, and how to have it deleted. It
+applies to Clients and to people whose comments or mentions appear on a Client's account.</p>
+
+<h2>What we store</h2>
+<p>For each connected Instagram account we store only what the tool needs to work:</p>
+<ul>
+  <li><strong>Account identifiers:</strong> the Instagram account ID and @username, the Client's name and a short
+    internal label, the Meta business portfolio ID, and the Meta user ID that granted access.</li>
+  <li><strong>The access token</strong> Meta issues when the Client connects, stored encrypted (AES-256-GCM). It is
+    never shown to anyone, including our team.</li>
+  <li><strong>Access details:</strong> which permissions were granted, when access expires, whether publishing is
+    switched on, and whether the connection is still valid.</li>
+  <li><strong>An action log:</strong> each time the tool replies to, hides or deletes a comment, or publishes a post
+    (including refused attempts), we record the time, the account, the action, its content (for example the
+    caption or reply text, and post or comment IDs) and the result. The log never contains access tokens.</li>
+  <li><strong>Media for publishing:</strong> images and videos our team uploads to publish are stored in a cloud
+    storage bucket under a random file name, because Instagram fetches them from a public web address.</li>
+</ul>
+
+<h2>What we read but do not store</h2>
+<p>When our team asks for it, the tool reads the Client's profile, posts, comments, mentions and insights from
+Instagram and shows them to the team member. This includes comment text and the usernames of people who
+comment on or mention the Client's account. We do not save this content in our systems. We do not access personal
+Instagram accounts, and we do not scrape Instagram.</p>
+
+<h2>How we use it</h2>
+<ul>
+  <li>To manage the Client's Instagram account as agreed with the Client: reporting, replying to comments,
+    moderating comments, and publishing content.</li>
+  <li>To check once a day that each connection still works, so we notice when access was removed or expired.</li>
+  <li>To keep a record of every action taken on a Client's account, so the Client and we can check what was done.</li>
+</ul>
+<p>Every action that changes an account must name the account's @username and is refused if it doesn't match. We
+do not sell data, use it for advertising, or combine one Client's data with another's.</p>
+
+<h2>Third parties</h2>
+<ul>
+  <li><strong>Meta (Instagram)</strong>: the source of all account data, through Meta's official API.</li>
+  <li><strong>Anthropic (Claude)</strong>: our team uses the Claude AI assistant to operate the tool, so content the
+    tool reads (posts, comments, insights) is processed by Claude to answer the team member's request.</li>
+  <li><strong>Supabase</strong>: cloud storage for media uploaded for publishing.</li>
+</ul>
+
+<h2>How long we keep it</h2>
+<ul>
+  <li>Account identifiers and the access token: until the Client disconnects or asks for deletion. The token is
+    deleted at once on disconnection.</li>
+  <li>The action log: kept as a record of what was done on the account, even after disconnection. It holds no
+    tokens. You can ask us to delete it.</li>
+  <li>Uploaded media: kept in storage until we remove it. You can ask us to delete it at any time.</li>
+</ul>
+
+<h2>Disconnecting and deleting your data</h2>
+<ul>
+  <li><strong>Ask us:</strong> email us (address below). When we disconnect an account, the tool cancels our app's
+    access with Meta and deletes the stored token and account details.</li>
+  <li><strong>Through Meta:</strong> if you remove Quorlyn Social Manager from your Facebook or Instagram settings,
+    Meta sends us a deletion request; we delete the matching account and its token automatically and give you a
+    confirmation code and a page where you can check the status.</li>
+</ul>
+
+<h2>Security</h2>
+<p>Access tokens are stored encrypted and removed from every error message and log. Connections to Meta use HTTPS.
+Only our own team can use the tool.</p>
+
+<h2>Your rights</h2>
+<p>Under India's Digital Personal Data Protection Act, 2023 and similar laws, you can ask us what personal data we
+hold about you, ask us to correct or delete it, withdraw your consent, and raise a grievance. Email us and we will
+respond within 30 days.</p>
+
+<h2>Children</h2>
+<p>The tool is for business accounts only and is not directed at anyone under 18.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy, we will update the effective date above and tell connected Clients.</p>
+
+<h2>Contact</h2>
+<p>Quorlyn: <a href="mailto:quorcall@gmail.com">quorcall@gmail.com</a></p>
+
+<footer>Quorlyn Social Manager uses the Instagram API under Meta's Platform Terms.</footer>
+</body>
+</html>
