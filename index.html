@@ -15,41 +15,52 @@
 </head>
 <body>
 <h1>Quorlyn Social Manager — Privacy Policy</h1>
-<p class="effective-date">Effective date: December 20, 2026</p>
+<p class="effective-date">Effective date: December 22, 2026</p>
 
 <p>Quorlyn ("we", "us") manages Instagram accounts for business clients ("Clients"). Quorlyn Social Manager is
 our internal tool: with a Client's written consent, it connects to the Client's Instagram Business or Creator
-account through Meta's official Instagram API so our team can read the account's posts, comments and insights,
-reply to comments and publish content on the Client's behalf.</p>
+account through Meta's official Instagram API so our team can read the account's posts, comments, insights and
+direct messages, reply to comments and messages, and publish content on the Client's behalf.</p>
 <p>This policy explains what data the tool handles, why, how long we keep it, and how to have it deleted. It
-applies to Clients and to people whose comments or mentions appear on a Client's account.</p>
+applies to Clients and to people whose comments, mentions or direct messages reach a Client's account.</p>
 
 <h2>What we store</h2>
 <p>For each connected Instagram account we store only what the tool needs to work:</p>
 <ul>
   <li><strong>Account identifiers:</strong> the Instagram account ID and @username, the Client's name and a short
-    internal label, the Meta business portfolio ID, and the Meta user ID that granted access.</li>
+    internal label, the Meta business portfolio ID, the Meta user ID that granted access, and, for connections
+    made through a Facebook Page, the Page ID.</li>
   <li><strong>The access token</strong> Meta issues when the Client connects, stored encrypted (AES-256-GCM). It is
     never shown to anyone, including our team.</li>
   <li><strong>Access details:</strong> which permissions were granted, when access expires, whether publishing is
     switched on, and whether the connection is still valid.</li>
-  <li><strong>An action log:</strong> each time the tool replies to, hides or deletes a comment, or publishes a post
+  <li><strong>An action log:</strong> each time the tool replies to, hides or deletes a comment, sends a direct
+    message, publishes a post,
+    connects or disconnects the account, switches publishing on or off, or finds that access was removed or expired
     (including refused attempts), we record the time, the account, the action, its content (for example the
-    caption or reply text, and post or comment IDs) and the result. The log never contains access tokens.</li>
+    caption or reply text, and post or comment IDs) and the result. For a direct message we record only the
+    recipient's Instagram-scoped ID and the message length, never the message text. The log never contains access
+    tokens.</li>
   <li><strong>Media for publishing:</strong> images and videos our team uploads to publish are stored in a cloud
     storage bucket under a random file name, because Instagram fetches them from a public web address.</li>
+  <li><strong>While connecting:</strong> if the Client manages several Instagram accounts, we hold the new access
+    token (encrypted) and the list of account names for up to 15 minutes, until the Client picks one.</li>
+  <li><strong>Backups:</strong> copies of our database, in which access tokens stay encrypted.</li>
 </ul>
 
 <h2>What we read but do not store</h2>
-<p>When our team asks for it, the tool reads the Client's profile, posts, comments, mentions and insights from
-Instagram and shows them to the team member. This includes comment text and the usernames of people who
-comment on or mention the Client's account. We do not save this content in our systems. We do not access personal
+<p>When our team asks for it, the tool reads the Client's profile, posts, comments, mentions, insights and direct
+messages from Instagram and shows them to the team member. This includes comment and message text and the
+usernames of people who comment on, mention or message the Client's account. We do not save this content in our
+systems. Meta may also notify our server when a new message arrives; we acknowledge and discard those
+notifications without storing them. We do not access personal
 Instagram accounts, and we do not scrape Instagram.</p>
 
 <h2>How we use it</h2>
 <ul>
   <li>To manage the Client's Instagram account as agreed with the Client: reporting, replying to comments,
-    moderating comments, and publishing content.</li>
+    moderating comments, replying to direct messages (within Meta's messaging window, and only after a team member
+    approves each reply), and publishing content.</li>
   <li>To check once a day that each connection still works, so we notice when access was removed or expired.</li>
   <li>To keep a record of every action taken on a Client's account, so the Client and we can check what was done.</li>
 </ul>
@@ -70,6 +81,9 @@ do not sell data, use it for advertising, or combine one Client's data with anot
     deleted at once on disconnection.</li>
   <li>The action log: kept as a record of what was done on the account, even after disconnection. It holds no
     tokens. You can ask us to delete it.</li>
+  <li>The connection record while connecting: deleted as soon as the Client picks an account. If they don't, it
+    stops working after 15 minutes and is deleted the next time anyone connects.</li>
+  <li>Backups: deleted after 30 days, so a disconnected account disappears from them within 30 days.</li>
   <li>Uploaded media: kept in storage until we remove it. You can ask us to delete it at any time.</li>
 </ul>
 
